@@ -17,13 +17,14 @@ Unity 4.x era, by the project's own evidence: UnityScript (`.js`) files —
 discontinued in 2018 — Visual Studio 2008-format solution files, and no
 `ProjectVersion.txt`, which this era of Unity didn't write.
 
-## What it appears to be
+## What it is
 
-The earliest sketch of a pair: one scene, a Models folder, and Unity's
-Standard Assets, with no C# scripts of its own yet. Its sibling
-`Adventure2` is the same idea grown up — player scripts, an inventory,
-an end zone. This one is the first step, kept because first steps are
-the point of an archive.
+The first step of the Adventure line, and only the first step: a single
+scene, `AdventureMap1`, built around one imported map model
+(`Adventure.fbx`) and its materials, on top of Unity's Standard Assets.
+There is no code of its own in here at all — no player, no mechanics.
+The game arrived in its sibling, `Adventure2`; this repo is the map
+before the game, kept because first steps are the point of an archive.
 
 208 files, ~48 MB (mostly Standard Assets and model data).
 
